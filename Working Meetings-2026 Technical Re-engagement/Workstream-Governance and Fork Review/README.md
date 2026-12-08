@@ -52,7 +52,11 @@ This folder contains meeting notes for the combined **Technical Governance** and
 
 ### UPCOMING
 
-1. :calendar: 2026-11-25 - _Agenda/meeting notes to be posted_
+1. :calendar: 2026-11-25 - [Agenda/meeting notes](2026-11-25_GovernanceForkReview_Agenda-Notes.md)
+    * Review Actions from past Governance and Fork Review meetings
+    * Alessandro's analyses: clarifying questions
+    * Initial thoughts on the draft policies and processes; commitments to contribute to each
+    * Determine the tasks we'll accomplish for the next meeting
 2. :calendar: 2026-12-09
 3. :calendar: 2026-12-23
 

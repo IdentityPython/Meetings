@@ -8,19 +8,45 @@ This folder contains meeting notes and artifacts for the workstream discussing t
 
 > _**Want to participate?** [RSVP](https://www.addevent.com/event/v1pxwkxqqtf0/?embed=true&embedshare=no) to register for the working group meetings._
 
-## KEY DELIVERABLES IN SCOPE
-* Outline of the documentation content that is needed
-* Prioritized documentation roadmap for each project repo
-* Guidelines to outline the documentation approach <br/> *(documentation relationship to code, content guidelines, documentation categories --- technical manual vs case studies etc), etc)*
-
-> ***Not in scope**: Detailed rules, guidance, or requirements related to the governance of documentation. Governance will generally be handled by the [Governance Workstream](../Workstream-Governance), though the Documentation Workstream is welcome to submit findings to the Governance Workstream to inform their work.*
-
 ## GOALS
 * Make it easy to deploy the tools
 * Help developers understand how to use the libraries
 * Automate doc publishing alongside automated releases
 * Better branding | and get rid of RTD!
 * Support modern IDEs | Yes and that includes Emacs!
+
+## WORKSTREAM ARTIFACTS
+_Artifacts created by the workstream, grouped the same way as the shared [Artifacts](../Artifacts) page, where you'll also find descriptions, status, and current requests for review._
+
+### Policies
+* [Documentation Policy](https://docs.google.com/document/d/1AgS15-xktdid1GWwDlCmMzbjMmJsenLG40RHX4CBdAs/edit?tab=t.74mzcwef7yj8) _(working draft in Google Docs; open for comments)_
+
+### Processes
+* _None yet_
+
+### Tooling & templates
+* [Documentation Templates](https://docs.google.com/document/d/1ELdoa-lBxhRR3pt2cEVwUrWHpKYj6ddQ2xtW-a0ltxw/edit?usp=sharing) _(working draft in Google Docs)_
+* Documentation toolchain proposal _(coming from Matthew)_
+
+### Guidance & examples
+* [Documentation Examples](../Artifacts/2026-11%20DRAFT%20IdPy%20Documentation%20Examples.md)
+* Auto-generated documentation experiments from [`saml2.client`](https://github.com/IdentityPython/pysaml2/blob/master/src/saml2/client.py)
+  * [in GitHub Pages](https://sebulibah.github.io/pysaml2/) _(Hannah)_
+  * [in Read The Docs](https://rtd-docs-example.readthedocs.io/en/latest/) _(Laura)_
+
+### Background & analysis
+* [Documentation Inventory](../Artifacts/2026-11%20DRAFT%20IdPy%20Documentation%20Inventory.md)
+* [pysaml2 documentation gap analysis](https://docs.google.com/document/d/1vpJlsZIX1_bzvt071hdsNXEr-Rk8hXoTjL-yF3t5MOQ/) _(Hannah)_
+* [Documentation Policy: Discussion Guide](../Artifacts/2026-11%20DRAFT%20IdPy%20Documentation%20Policy%20-%20Discussion%20Guide.md) _(superseded by the Documentation Policy)_
+
+### Initial key deliverables in scope
+_These were the deliverables set when the workstream started. The scope has shifted somewhat since then (for example, toward a documentation policy and shared templates), as reflected in the artifacts above._
+
+* Outline of the documentation content that is needed
+* Prioritized documentation roadmap for each project repo
+* Guidelines to outline the documentation approach <br/> *(documentation relationship to code, content guidelines, documentation categories --- technical manual vs case studies etc), etc)*
+
+> ***Not in scope**: Detailed rules, guidance, or requirements related to the governance of documentation. Governance will generally be handled by the [Governance Workstream](../Workstream-Governance), though the Documentation Workstream is welcome to submit findings to the Governance Workstream to inform their work.*
 
 ## TASKS
 * Scope out how hard adding type hints will be
@@ -36,16 +62,6 @@ This folder contains meeting notes and artifacts for the workstream discussing t
   * [IdPyOIDC Docs](https://idpy-oidc.readthedocs.io/en/latest/) | [Source](https://github.com/IdentityPython/idpy-oidc/tree/main/doc)
   * [Djangosaml2 Docs](https://djangosaml2.readthedocs.io/) | [Source](https://github.com/IdentityPython/djangosaml2/tree/master/docs)
 
-## WORKSTREAM ARTIFACTS
-_Artifacts created by the workgroup. These are now collected, with descriptions and current requests for review, in the shared [Artifacts](../Artifacts) folder._
-
-* [Draft Policy Discussion](../Artifacts/2026-11%20DRAFT%20IdPy%20Documentation%20Policy%20-%20Discussion%20Guide.md)
-* [Sample Documentation Examples](../Artifacts/2026-11%20DRAFT%20IdPy%20Documentation%20Examples.md)
-* [Documentation Inventory](../Artifacts/2026-11%20DRAFT%20IdPy%20Documentation%20Inventory.md)
-* Auto-generated documentation experiments from [`saml2.client`](https://github.com/IdentityPython/pysaml2/blob/master/src/saml2/client.py)
-  * [in GitHub Pages](https://sebulibah.github.io/pysaml2/) _(Hannah)_
-  * [in Read The Docs](https://rtd-docs-example.readthedocs.io/en/latest/) _(Laura)_
-
 ## MEETINGS
 
 ### PAST MEETINGS
@@ -54,14 +70,14 @@ _Artifacts created by the workgroup. These are now collected, with descriptions 
 3. :calendar: 2026-10-21 - [Agenda/meeting notes](2026-10-21_Documentation_Agenda-Notes.md)
 4. :calendar: 2026-11-04 - [Agenda/meeting notes](2026-11-04_Documentation_Agenda-Notes.md)
 5. :calendar: 2026-11-18 - [Agenda/meeting notes](2026-11-18_Documentation_Agenda-Notes.md)
+6. :calendar: 2026-12-02 - [Agenda/meeting notes](2026-12-02_Documentation_Agenda-Notes.md)
 
 
 ### UPCOMING
-6. :calendar: 2026-12-02 - [Agenda/meeting notes](2026-12-02_Documentation_Agenda-Notes.md)
-   * Review updates from Board meeting & other workstreams
+7. :calendar: 2026-12-16
    * Review Actions from past meeting
-   * [IdPy Documentation Policy](https://docs.google.com/document/d/1AgS15-xktdid1GWwDlCmMzbjMmJsenLG40RHX4CBdAs/edit?tab=t.74mzcwef7yj8): remaining items _(community feedback; C1 tooling; C3 theme and branding; shared resources)_
-   * Review the [Documentation Templates](https://docs.google.com/document/d/1ELdoa-lBxhRR3pt2cEVwUrWHpKYj6ddQ2xtW-a0ltxw/edit?usp=sharing), starting with the front-matter pages
+   * Documentation tooling: Matthew's proposal _(Documentation Policy item C1)_
+   * [Documentation Templates](https://docs.google.com/document/d/1ELdoa-lBxhRR3pt2cEVwUrWHpKYj6ddQ2xtW-a0ltxw/edit?usp=sharing): comments and next steps
    * Determine the tasks we'll accomplish for the next meeting.
 
 ### FUTURE MEETINGS
@@ -71,8 +87,13 @@ _Artifacts created by the workgroup. These are now collected, with descriptions 
 > * Review schedule for upcoming meetings for feasibility
 > * Determine the tasks we'll accomplish for the next meeting
 
-7. :calendar: 2026-12-16
-8. :calendar: 2026-11-30
+8. :calendar: 2026-12-30 _(CANCELLED - holidays)_
+9. :calendar: 2027-01-13
+10. :calendar: 2027-01-27
+11. :calendar: 2027-02-10
+12. :calendar: 2027-02-24
+13. :calendar: 2027-03-10
+14. :calendar: 2027-03-24
 
 ---
 ## More information
