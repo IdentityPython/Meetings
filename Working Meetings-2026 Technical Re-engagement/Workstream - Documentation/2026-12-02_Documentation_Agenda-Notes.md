@@ -81,14 +81,9 @@ _(complete inventory, including past assignments)_
 
 **Carried forward from earlier meetings**
 
-_Should these items be closed?_
+_Reviewed 16 Dec: the theming/branding item was reassigned to Laura; the rest were closed. They had no progress, and the workstream is focusing on the policies, practices and guidelines for IdentityPython._
 
-- [ ] **All** - look for any IdentityPython theming/branding documentation that may exist _(from 18 Nov)_
-- [ ] **All** - check the [Documentation Inventory](../Artifacts/2026-11%20DRAFT%20IdPy%20Documentation%20Inventory.md) for the projects you know: how existing documentation fits the guidelines, including markup format. The first pass (AI-assisted) is done; it still needs checking by people who know each project _(from 4 Nov)_
-- [ ] **Shannon** - try a revised prompt that incorporates the Diátaxis structure and the agreed requirements _(from 21 Oct)_
-- [ ] **Matthew** - test open-weight models against proprietary models for generating technical documentation _(from 21 Oct)_
-- [ ] **All** - start an improved SATOSA getting-started guide as the first documentation example _(from 7 Oct; Hannah's 2 Dec experiment is a starting point)_
-- [ ] **All** - consider which projects to prioritize for documentation _(from 7 Oct)_ -- **SUGGESTION**: leave these decisions to the project maintainers as they are identified per proejct.
+- [ ] **Laura** - look for any IdentityPython theming/branding documentation that may exist _(from 18 Nov; reassigned from All on 16 Dec)_
 
 **Closed**
 
@@ -100,3 +95,8 @@ _Should these items be closed?_
 - [X] **Anyone not on the call** - review the discussion guide _(from 4 Nov; superseded by the [Documentation Policy](https://docs.google.com/document/d/1AgS15-xktdid1GWwDlCmMzbjMmJsenLG40RHX4CBdAs/edit?tab=t.74mzcwef7yj8))_
 - [X] **Laura** - send the discussion guide to Matthew for his input _(from 4 Nov; done, Matthew gave input on 2 Dec)_
 - [X] **Laura** - bring the Documentation Policy to the Board (14 Dec) _(from 18 Nov)_ (On board agenda with other policy review.)
+- [X] **All** - check the [Documentation Inventory](../Artifacts/2026-11%20DRAFT%20IdPy%20Documentation%20Inventory.md) for the projects you know: how existing documentation fits the guidelines, including markup format. The first pass (AI-assisted) is done; it still needs checking by people who know each project _(from 4 Nov)_ _(closed 16 Dec)_
+- [X] **Shannon** - try a revised prompt that incorporates the Diátaxis structure and the agreed requirements _(from 21 Oct)_ _(closed 16 Dec)_
+- [X] **Matthew** - test open-weight models against proprietary models for generating technical documentation _(from 21 Oct)_ _(closed 16 Dec)_
+- [X] **All** - start an improved SATOSA getting-started guide as the first documentation example _(from 7 Oct; Hannah's 2 Dec experiment is a starting point)_ _(closed 16 Dec)_
+- [X] **All** - consider which projects to prioritize for documentation _(from 7 Oct)_ -- **SUGGESTION**: leave these decisions to the project maintainers as they are identified per proejct. _(closed 16 Dec)_

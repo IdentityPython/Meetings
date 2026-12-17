@@ -19,7 +19,7 @@ This folder contains meeting notes and artifacts for the workstream discussing t
 _Artifacts created by the workstream, grouped the same way as the shared [Artifacts](../Artifacts) page, where you'll also find descriptions, status, and current requests for review._
 
 ### Policies
-* [Documentation Policy](https://docs.google.com/document/d/1AgS15-xktdid1GWwDlCmMzbjMmJsenLG40RHX4CBdAs/edit?tab=t.74mzcwef7yj8) _(working draft in Google Docs; open for comments)_
+* [Documentation Policy](https://docs.google.com/document/d/1AgS15-xktdid1GWwDlCmMzbjMmJsenLG40RHX4CBdAs/edit?tab=t.74mzcwef7yj8) _(proposed to the Maintainer Group)_
 
 ### Processes
 * _None yet_
@@ -71,13 +71,15 @@ _These were the deliverables set when the workstream started. The scope has shif
 4. :calendar: 2026-11-04 - [Agenda/meeting notes](2026-11-04_Documentation_Agenda-Notes.md)
 5. :calendar: 2026-11-18 - [Agenda/meeting notes](2026-11-18_Documentation_Agenda-Notes.md)
 6. :calendar: 2026-12-02 - [Agenda/meeting notes](2026-12-02_Documentation_Agenda-Notes.md)
+7. :calendar: 2026-12-16 - [Agenda/meeting notes](2026-12-16_Documentation_Agenda-Notes.md)
+8. :calendar: 2026-12-30 _(CANCELLED - holidays)_
 
 
 ### UPCOMING
-7. :calendar: 2026-12-16
+9. :calendar: 2027-01-13 - [Agenda/meeting notes](2027-01-13_Documentation_Agenda-Notes.md)
+   * Review updates from Board meeting & other workstreams
    * Review Actions from past meeting
-   * Documentation tooling: Matthew's proposal _(Documentation Policy item C1)_
-   * [Documentation Templates](https://docs.google.com/document/d/1ELdoa-lBxhRR3pt2cEVwUrWHpKYj6ddQ2xtW-a0ltxw/edit?usp=sharing): comments and next steps
+   * Wrapping up the workstream: agree what's left for the next three months (tooling guide, templates, and front matter for each IdPy project)
    * Determine the tasks we'll accomplish for the next meeting.
 
 ### FUTURE MEETINGS
@@ -87,8 +89,6 @@ _These were the deliverables set when the workstream started. The scope has shif
 > * Review schedule for upcoming meetings for feasibility
 > * Determine the tasks we'll accomplish for the next meeting
 
-8. :calendar: 2026-12-30 _(CANCELLED - holidays)_
-9. :calendar: 2027-01-13
 10. :calendar: 2027-01-27
 11. :calendar: 2027-02-10
 12. :calendar: 2027-02-24

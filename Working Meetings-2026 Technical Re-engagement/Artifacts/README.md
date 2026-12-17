@@ -13,48 +13,42 @@ The following require input from Workstream members & the community. The list is
 **How to respond:** for working drafts, edit or comment directly in the Google Doc. For items you can read on GitHub, open an [issue](https://github.com/IdentityPython/Meetings/issues) or a pull request, or bring it to the next workstream meeting.
 
 > [!NOTE]
-> _Updated **18 November 2026** · next update **25 November 2026**_
+> _Updated **17 December 2026** · next update **5 January 2027**_
 >
-> 1. **Prepare for the next Documentation meeting**
+> The workstreams resume in January with a three-month push to finish their work, through March 2027. Both first meetings will agree what's left and who will take each piece.
+>
+> 1. **Prepare for the first Governance & Fork Review meeting of 2027**
 >    * **Artifacts:**
->      * Read and comment on: the [Documentation Templates](https://docs.google.com/document/d/1ELdoa-lBxhRR3pt2cEVwUrWHpKYj6ddQ2xtW-a0ltxw/edit?usp=sharing) (Google Doc, working draft), especially the four front-matter pages every project must have: overview, getting started, security & versions, and release notes
->      * Skim: the near-final [Documentation Policy](https://docs.google.com/document/d/1AgS15-xktdid1GWwDlCmMzbjMmJsenLG40RHX4CBdAs/edit?tab=t.74mzcwef7yj8), to see how the templates will be used
->    * **What's needed:**
->      * Comment on whether the front-matter templates would work for the projects you know.
->      * Share any existing IdPy theming or branding you know of (logos, colours, style guides), for policy item C3.
->    * **Who:** Documentation workstream
->    * **By:** 1 Dec, ahead of the 2 Dec Documentation meeting
-> 2. **Give feedback on the IdPy Documentation Policy**
->    * **Artifact:** [Documentation Policy](https://docs.google.com/document/d/1AgS15-xktdid1GWwDlCmMzbjMmJsenLG40RHX4CBdAs/edit?tab=t.74mzcwef7yj8) (Google Doc; anyone with the link can comment)
->    * **What's needed:** the Documentation workstream has agreed on all items except C1 (tooling) and C3 (theme and branding). Before it goes to the Board, tell us if anything would cause problems for a project you use or maintain.
->    * **Who:** anyone in the IdPy community
->    * **By:** 30 Nov
-> 3. **Prepare for the next Governance & Fork Review meeting**
->    * **Artifacts:**
->      * Read: Alessandro's [Gap Analysis Against Open Source Best Practices](IdentityPython_Gap_Analysis_Against_Open_Source_Best_Practices.md), [Project Map by Protocol and Type](IdentityPython_Project_Map_By_Protocol_and_Type.md) and [Organizational TOWS Analysis](IdentityPython_Organizational_TOWS_Analysis%20-%20GPT-5.4.md)
->      * Skim and add comments to: the draft policies [Contribution Guidelines](https://docs.google.com/document/d/1UKQUJxGpt5t_zRlI1GZb_A2c2hZ9NdecJc0B-7NsJlA/edit?usp=drive_link) and [Roles and Maintainer Model](https://docs.google.com/document/d/1Yqsrzqa-1PRybCcFxHbx6FlnxLeAGHen_ddQBWMyW5s/edit?usp=drive_link), and the draft processes [Release Process](https://docs.google.com/document/d/1Luv89uvxAWHjvNjapOc-dSE2ki3ZczviG7HK5nLmO6Y/edit?usp=drive_link) and [Fork Integration Approach](https://docs.google.com/document/d/1mD6xxdcYQkzWYpEGqLvucxoW3MtKv8JVQM0hZj5kHK0/edit?usp=drive_link) (Google Docs, working drafts; workstream participants only)
->    * **What's needed:**
->      * Note any clarifying questions about Alessandro's documents.
->      * Bring your initial thoughts on the four drafts, especially the sections marked ✍️ **Needed**.
->      * Think about which draft you could help write. At the meeting, we'll ask for a commitment to contribute to each one.
+>      * Read: the [IdentityPython Maintainer Group regulation](https://docs.google.com/document/d/1T2fWH4Ykkeh2N6WE1XHZLkGwu61-otph0D20V1dq6is), approved by the Board on 14 Dec
+>      * Skim: the [6 Jan agenda](../Workstream-Governance%20and%20Fork%20Review/2027-01-06_GovernanceForkReview_Agenda-Notes.md), which lists what's left: the [Contribution Guidelines](https://docs.google.com/document/d/1UKQUJxGpt5t_zRlI1GZb_A2c2hZ9NdecJc0B-7NsJlA/edit?usp=drive_link), [Project Maintenance Policy](2026-11%20DRAFT%20IdPy%20Project%20Maintenance%20Policy%20-%20Initial%20Draft.md), [Release Process](https://docs.google.com/document/d/1Luv89uvxAWHjvNjapOc-dSE2ki3ZczviG7HK5nLmO6Y/edit?usp=drive_link), Security Incident Response Plan, tooling, and onboarding maintainers for each project
+>    * **What's needed:** come ready to agree the list of what's left, and to say which piece you can take on.
 >    * **Who:** Governance & Fork Review workstream
->    * **By:** Wednesday 25 Nov, the first combined Governance & Fork Review meeting (6:00 San Francisco / 9:00 New York / 13:00 London / 15:00 Berlin)
-> 4. **New & updated since the last update** (12 Nov)
+>    * **By:** Wednesday 6 Jan 2027
+> 2. **Prepare for the first Documentation meeting of 2027**
+>    * **Artifacts:**
+>      * Read and comment on: the [Documentation Templates](https://docs.google.com/document/d/1ELdoa-lBxhRR3pt2cEVwUrWHpKYj6ddQ2xtW-a0ltxw/edit?usp=sharing) (Google Doc, working draft)
+>      * Skim: the [13 Jan agenda](../Workstream%20-%20Documentation/2027-01-13_Documentation_Agenda-Notes.md), which lists what's left: the tooling guide, the templates, and front matter for each IdPy project
+>    * **What's needed:** come ready to agree the list of what's left, how to scope the front-matter work so it's doable in three months, and which piece you can take on.
+>    * **Who:** Documentation workstream
+>    * **By:** Wednesday 13 Jan 2027
+> 3. **New & updated since the last update** (18 Nov)
 >    * Policies
->      * **[Documentation Policy](https://docs.google.com/document/d/1AgS15-xktdid1GWwDlCmMzbjMmJsenLG40RHX4CBdAs/edit?tab=t.74mzcwef7yj8)** - _Updated: agreed by the Documentation workstream on 18 Nov (except C1 tooling and C3 theme and branding). Now open for comments from anyone with the link._
->      * **[Roles and Maintainer Model](https://docs.google.com/document/d/1Yqsrzqa-1PRybCcFxHbx6FlnxLeAGHen_ddQBWMyW5s/edit?usp=drive_link)** - _Updated: a project now needs at least two named maintainers to be listed as Active, and all 18 public, non-archived repositories are listed. Now a Google Doc working draft._
->      * **[Contribution Guidelines](https://docs.google.com/document/d/1UKQUJxGpt5t_zRlI1GZb_A2c2hZ9NdecJc0B-7NsJlA/edit?usp=drive_link)** - _Now a Google Doc working draft._
+>      * **[Documentation Policy](https://docs.google.com/document/d/1AgS15-xktdid1GWwDlCmMzbjMmJsenLG40RHX4CBdAs/edit?tab=t.74mzcwef7yj8)** - _Proposed to the Maintainer Group, which agrees shared rules and policies under the new regulation._
+>      * **[Project Maintenance Policy](2026-11%20DRAFT%20IdPy%20Project%20Maintenance%20Policy%20-%20Initial%20Draft.md)** - _New: what every IdPy project must, should or may do to stay healthy, with its [discussion guide](2026-11%20DRAFT%20IdPy%20Project%20Maintenance%20Policy%20-%20Discussion%20Guide.md)._
+>      * **[Roles and Maintainer Model](2026-11%20DRAFT%20IdPy%20Roles%20and%20Maintainer%20Model.md)** - _Updated: most of it is now covered by the Maintainer Group regulation. The draft shows where each part is handled, and will be retired._
 >    * Processes
->      * **[Release Process](https://docs.google.com/document/d/1Luv89uvxAWHjvNjapOc-dSE2ki3ZczviG7HK5nLmO6Y/edit?usp=drive_link)** and **[Fork Integration Approach](https://docs.google.com/document/d/1mD6xxdcYQkzWYpEGqLvucxoW3MtKv8JVQM0hZj5kHK0/edit?usp=drive_link)** - _Now Google Doc working drafts._
->    * Tooling & Templates
->      * **[Documentation Templates](https://docs.google.com/document/d/1ELdoa-lBxhRR3pt2cEVwUrWHpKYj6ddQ2xtW-a0ltxw/edit?usp=sharing)** - _Now a Google Doc working draft, to be reviewed at the 2 Dec Documentation meeting._
+>      * **[Communications Strategy](2026-11%20DRAFT%20IdPy%20Communications%20Strategy.md)** - _To be taken up at Board level (Community and communications portfolio)._
+>    * Guidance & examples
+>      * **[Fork Integration Approach](2026-11%20DRAFT%20IdPy%20Fork%20Integration%20Approach.md)** - _Moved here from Processes. Under the regulation, these decisions sit with each project's maintainers; it will be redrafted as a simple checklist._
 >    * Background & analysis
->      * **[Documentation Policy: Discussion Guide](2026-11%20DRAFT%20IdPy%20Documentation%20Policy%20-%20Discussion%20Guide.md)** - _Moved here from Policies. It has been superseded by the Documentation Policy itself._
+>      * **[Recovery Team Model](IdentityPython_Recovery_Team_Model_2026-11-12_final.md)** - _New, from Alessandro._
 
 ### Recently completed
 _Items from last week's list that are done. They stay here for one week._
 
-* **Documentation Policy reviewed** line by line at the [18 Nov meeting](../Workstream%20-%20Documentation/2026-11-18_Documentation_Agenda-Notes.md). All items agreed except C1 (tooling) and C3 (theme and branding).
+* **Maintainer Group regulation approved** by the IdentityPython Board on 14 Dec 2026.
+* **Documentation Policy** agreed by the Documentation workstream and proposed to the Maintainer Group.
+
 ---
 
 ## Artifacts
@@ -73,7 +67,7 @@ _Items from last week's list that are done. They stay here for one week._
 * ✍️ **Working draft:** being actively written by workstream members in a shared Google Doc (linked in the Status column). This is the stage for filling gaps, proposing larger changes, and adding new content. Access to the Google Doc is limited to workstream participants, and any copy on GitHub may be out of date. To take part, [join a workstream](../README.md#workstreams).
 * 📄 **Read it on GitHub:** the version on GitHub is current. Anyone can read it and react through an [issue](https://github.com/IdentityPython/Meetings/issues), a pull request, or at a workstream meeting.
 * 🧪 **Try the experiment:** a prototype to look at and learn from.
-* 📨 **Proposed:** sent to the maintainer group or Board for consent.
+* 📨 **Proposed:** sent to the Maintainer Group, which agrees shared rules and policies under the Maintainer Group regulation (or to the Board, for matters outside the Maintainer Group's remit).
 * ✅ **Adopted:** in effect.
 * 🗓️ **Coming later:** a workstream has committed to producing it.
 
@@ -82,9 +76,9 @@ _Rules that IdentityPython projects and their contributors are expected to follo
 
 | Artifact                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | Status                                                                                                                                                                  |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **[Documentation Policy](https://docs.google.com/document/d/1AgS15-xktdid1GWwDlCmMzbjMmJsenLG40RHX4CBdAs/edit?tab=t.74mzcwef7yj8)**<br/><sub>_The policy on what documentation every IdPy project needs, how it is written and built, what a pull request must include, and who looks after it. Agreed by the Documentation workstream on 18 Nov, except tooling (C1) and theme and branding (C3). It will go to the Board for approval._</sub><br/><br/><sub>Workstream: Documentation</sub> | ✍️ Working draft<br/>[Google Doc](https://docs.google.com/document/d/1AgS15-xktdid1GWwDlCmMzbjMmJsenLG40RHX4CBdAs/edit?tab=t.74mzcwef7yj8) _(anyone can comment)_<br/><sub>_Community feedback by 30 Nov; then to the Board_</sub> |
+| **[Documentation Policy](https://docs.google.com/document/d/1AgS15-xktdid1GWwDlCmMzbjMmJsenLG40RHX4CBdAs/edit?tab=t.74mzcwef7yj8)**<br/><sub>_The policy on what documentation every IdPy project needs, how it is written and built, what a pull request must include, and who looks after it. Agreed by the Documentation workstream and proposed to the Maintainer Group, which agrees shared rules and policies under the Maintainer Group regulation._</sub><br/><br/><sub>Workstream: Documentation</sub> | 📨 Proposed<br/>[Google Doc](https://docs.google.com/document/d/1AgS15-xktdid1GWwDlCmMzbjMmJsenLG40RHX4CBdAs/edit?tab=t.74mzcwef7yj8) |
 | **[Contribution guidelines](2026-11%20DRAFT%20IdPy%20Contribution%20Guidelines.md)**<br/><sub>_High-level guidelines for contributing to any IdPy project._</sub><br/><br/><sub>Workstream: Governance & Fork Review</sub> | ✍️ Working draft<br/>[Google Doc](https://docs.google.com/document/d/1UKQUJxGpt5t_zRlI1GZb_A2c2hZ9NdecJc0B-7NsJlA/edit?usp=drive_link) _(workstream participants)_ |
-| **[Roles and maintainer model](2026-11%20DRAFT%20IdPy%20Roles%20and%20Maintainer%20Model.md)**<br/><sub>_Who maintains what, what maintainers are responsible for, and how people become maintainers._</sub><br/><br/><sub>Workstream: Governance & Fork Review</sub> | ✍️ Working draft<br/>[Google Doc](https://docs.google.com/document/d/1Yqsrzqa-1PRybCcFxHbx6FlnxLeAGHen_ddQBWMyW5s/edit?usp=drive_link) _(workstream participants)_ |
+| **[Roles and maintainer model](2026-11%20DRAFT%20IdPy%20Roles%20and%20Maintainer%20Model.md)**<br/><sub>_Who maintains what, what maintainers are responsible for, and how people become maintainers. Most of this is now covered by the Maintainer Group regulation (approved 14 Dec 2026); the draft shows where each part is handled, and will be retired._</sub><br/><br/><sub>Workstream: Governance & Fork Review</sub> | ✍️ Working draft<br/>[Google Doc](https://docs.google.com/document/d/1Yqsrzqa-1PRybCcFxHbx6FlnxLeAGHen_ddQBWMyW5s/edit?usp=drive_link) _(workstream participants)_ |
 | **[Project Maintenance Policy](2026-11%20DRAFT%20IdPy%20Project%20Maintenance%20Policy%20-%20Initial%20Draft.md)**<br/><sub>_What every IdPy project must, should or may do to stay healthy: maintainers, responsiveness, security and dependencies, releases, and project status. Each project's two named maintainers are responsible for meeting it; the maintainer group provides the shared roles and tools and checks how projects are doing. Uses the same structure as the Documentation Policy._</sub><br/><br/><sub>Workstream: Governance & Fork Review</sub> | 📄 Read it on GitHub<br/><sub>_Initial draft, not yet reviewed; to be discussed 9 Dec_</sub> |
 | **[Project Statutes](https://github.com/IdentityPython/Governance/blob/master/idpy-statutes.md)**<br/><sub>_IdentityPython's founding governance document._</sub><br/><br/><sub>Workstream: Governance & Fork Review</sub> | 📄 Read it on GitHub<br/><sub>_Predates 2026; to be reviewed_</sub> |
 | **[Project Addition Policy](https://github.com/IdentityPython/Governance/blob/master/idpy-projects.md)**<br/><sub>_How a project becomes part of IdentityPython._</sub><br/><br/><sub>Workstream: Governance & Fork Review</sub> | 📄 Read it on GitHub<br/><sub>_Predates 2026; to be reviewed_</sub> |
@@ -96,8 +90,7 @@ _Step-by-step ways of getting things done._
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
 | **[Security Incident Response Plan](https://github.com/IdentityPython/Governance/blob/master/idpy-incidentresponse.md)**<br/><sub>_How security incidents in IdPy projects are handled._</sub><br/><br/><sub>Workstream: Governance & Fork Review</sub> | 📄 Read it on GitHub<br/><sub>_Predates 2026; to be reviewed_</sub> |
 | **[Release process](2026-11%20DRAFT%20IdPy%20Release%20Process.md)**<br/><sub>_How a maintainer cuts a release, aiming for releases that are easy, frequent and automated._</sub><br/><br/><sub>Workstream: Governance & Fork Review</sub> | ✍️ Working draft<br/>[Google Doc](https://docs.google.com/document/d/1Luv89uvxAWHjvNjapOc-dSE2ki3ZczviG7HK5nLmO6Y/edit?usp=drive_link) _(workstream participants)_ |
-| **[Fork integration approach](2026-11%20DRAFT%20IdPy%20Fork%20Integration%20Approach.md)**<br/><sub>_How changes in community forks are evaluated and brought back into the main projects._</sub><br/><br/><sub>Workstream: Governance & Fork Review</sub> | ✍️ Working draft<br/>[Google Doc](https://docs.google.com/document/d/1mD6xxdcYQkzWYpEGqLvucxoW3MtKv8JVQM0hZj5kHK0/edit?usp=drive_link) _(workstream participants)_ |
-| **[Communications strategy](2026-11%20DRAFT%20IdPy%20Communications%20Strategy.md)**<br/><sub>_How the project communicates with its community, and where to find what._</sub><br/><br/><sub>Workstream: Governance & Fork Review</sub> | 📄 Read it on GitHub<br/><sub>_Starting draft, not yet reviewed_</sub> |
+| **[Communications strategy](2026-11%20DRAFT%20IdPy%20Communications%20Strategy.md)**<br/><sub>_How the project communicates with its community, and where to find what._</sub><br/><br/><sub>Board (Community and communications portfolio)</sub> | 📄 Read it on GitHub<br/><sub>_Starting draft; to be taken up at Board level_</sub> |
 
 ### Tooling & templates
 _Shared tools, configurations and templates that projects can adopt._
@@ -116,6 +109,7 @@ _Advice and good examples to learn from. Not rules._
 | **[Documentation Examples](2026-11%20DRAFT%20IdPy%20Documentation%20Examples.md)**<br/><sub>_Documentation from other projects worth learning from. Each entry says what to borrow and which part of IdPy's documentation it could inform. Includes frameworks such as Diátaxis, peer identity projects, and our own experiments._</sub><br/><br/><sub>Workstream: Documentation</sub>                                                                                                                                                                           | 📄 Read it on GitHub |
 | **[Auto-generated docs experiment: GitHub Pages](https://sebulibah.github.io/pysaml2/)** _(Hannah)_<br/><sub>_API reference generated from the docstrings in pysaml2's [`saml2.client`](https://github.com/IdentityPython/pysaml2/blob/master/src/saml2/client.py) (Sphinx with autodoc2, Markdown), plus added type hints for cross-references._</sub><br/><br/><sub>Workstream: Documentation</sub>                                                                                                                                                            | 🧪 Try the experiment |
 | **[Auto-generated docs experiment: Read the Docs](https://rtd-docs-example.readthedocs.io/en/latest/)** _(Laura)_<br/><sub>_The same pysaml2 source, used for an AI-assisted prototype of user-focused summaries and class reference on Read the Docs. This resource also has an analysis of the effectiveness of the docstrings in the clint.py code that was chosen for the example, and a description of what would be included in an improved set. (this improved documentation was auto created by AI._</sub><br/><br/><sub>Workstream: Documentation</sub> | 🧪 Try the experiment |
+| **[Fork integration approach](2026-11%20DRAFT%20IdPy%20Fork%20Integration%20Approach.md)**<br/><sub>_A suggested approach for evaluating changes in community forks and bringing them back into the main projects. Under the Maintainer Group regulation, these decisions sit with each project's maintainers, so this will be redrafted as a simple guidance checklist._</sub><br/><br/><sub>Workstream: Governance & Fork Review</sub> | ✍️ Working draft<br/>[Google Doc](https://docs.google.com/document/d/1mD6xxdcYQkzWYpEGqLvucxoW3MtKv8JVQM0hZj5kHK0/edit?usp=drive_link) _(workstream participants)_ |
 
 ### Background & analysis
 _Research and findings that inform the policies and processes above._

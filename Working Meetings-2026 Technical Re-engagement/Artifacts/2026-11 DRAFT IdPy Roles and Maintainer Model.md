@@ -5,6 +5,28 @@ _Governance & Fork Review workstream · coordinated by Laura Paglione · draft s
 > [!IMPORTANT]
 > **The live version of this draft is now in a [Google Doc](https://docs.google.com/document/d/1Yqsrzqa-1PRybCcFxHbx6FlnxLeAGHen_ddQBWMyW5s/edit?usp=drive_link)** for collaborative editing (workstream participants only). This copy on GitHub is a snapshot from 12 Nov 2026 and may be out of date.
 
+> [!WARNING]
+> **Most of this draft is now covered by the [IdentityPython Maintainer Group regulation](https://docs.google.com/document/d/1T2fWH4Ykkeh2N6WE1XHZLkGwu61-otph0D20V1dq6is), approved by the Board on 14 Dec 2026.** The table below shows where each part is handled now. Once the remaining items have a home, this document will be retired.
+
+| Part of this draft | Where it's handled now |
+|---|---|
+| **Roles:** Contributor | Not in the regulation. Covered by the [Contribution Guidelines](2026-11%20DRAFT%20IdPy%20Contribution%20Guidelines.md) |
+| **Roles:** Project maintainer | Regulation §4.1 (role) |
+| **Roles:** Maintainer group | Regulation §1 (the Maintainer Group is now all project maintainers plus the Steering Group) and §2 (Maintainer Steering Group). The three Board appointees now form the Steering Group (§2.1, §6.2) |
+| **Roles:** Project architect | Regulation §2.4 |
+| **Roles:** Incident manager | Regulation §2.5 (the Steering Group, as a body) |
+| **Roles:** Coordinator | Not defined in the regulation; §2.3 says the coordinator may support the Steering Group. The role itself is for the Board to define |
+| **Roles:** Board | IdentityPython Statutes ([DRACC 0024](https://commonsconservancy.org/dracc/0024)) |
+| **Project maintainers:** two named maintainers per project | Regulation §4.2 and §5; takes effect 1 July 2027 (§6.2) |
+| **Project maintainers:** maintainers listed by name per project | Regulation §2.2: the Steering Group keeps a public list of each project's maintainers. Filling it is workstream execution work (identifying and onboarding maintainers) |
+| **What maintainers commit to** | Regulation §4.4 (acknowledgement period still to agree). Documentation duties are in the [Documentation Policy](https://docs.google.com/document/d/1AgS15-xktdid1GWwDlCmMzbjMmJsenLG40RHX4CBdAs/edit?tab=t.74mzcwef7yj8) |
+| **Project status** labels | Regulation §5; the Steering Group assigns each project's status (§2.2) |
+| **Becoming a maintainer** | Regulation §4.3 (appointed by the Steering Group, usually on an existing maintainer's suggestion) |
+| **Stepping back**, unresponsive maintainers | Regulation §4.5; removal in §4.6 |
+| **Open:** what an Inactive project still gets | Still open; listed as a question in the regulation draft |
+
+_Section numbers are from the regulation draft of 27 Nov 2026._
+
 > [!NOTE]
 > **This is a starting draft, written in the shape we expect the final version to take.**
 > Sections marked ✍️ **Needed** are where the workstream needs your input. The starting positions come from workstream meeting notes, Board decisions, and Alessandro's [gap analysis](IdentityPython_Gap_Analysis_Against_Open_Source_Best_Practices.md). They are proposals, not decisions. A summary of what's needed is [at the end](#whats-needed-to-finish-this-draft).

@@ -52,20 +52,33 @@ This folder contains meeting notes for the combined **Technical Governance** and
 
 ### UPCOMING
 
-1. :calendar: 2026-11-25 - [Agenda/meeting notes](2026-11-25_GovernanceForkReview_Agenda-Notes.md)
-    * Review Actions from past Governance and Fork Review meetings
-    * Alessandro's analyses: clarifying questions
-    * Initial thoughts on the draft policies and processes; commitments to contribute to each
+4. :calendar: 2027-01-06 - [Agenda/meeting notes](2027-01-06_GovernanceForkReview_Agenda-Notes.md)
+    * Review updates from Board meeting & other workstreams
+    * Review Actions from past meetings
+    * Wrapping up the workstream: agree what's left for the next three months (policies, processes, tooling, and onboarding maintainers for each project)
     * Determine the tasks we'll accomplish for the next meeting
-2. :calendar: 2026-12-09
-3. :calendar: 2026-12-23
+
+### FUTURE MEETINGS
 
 > _Each meeting will have a similar agenda format:_
 > * Review progress - discuss blockers
 > * Review schedule for upcoming meetings for feasibility
 > * Determine the tasks we'll accomplish for the next meeting
 
+5. :calendar: 2027-01-20
+6. :calendar: 2027-02-03
+7. :calendar: 2027-02-17
+8. :calendar: 2027-03-03
+9. :calendar: 2027-03-17
+10. :calendar: 2027-03-31
+
 ### PAST MEETINGS
+
+**Governance & Fork Review**
+1. :calendar: 2026-11-25 - [Agenda/meeting notes](2026-11-25_GovernanceForkReview_Agenda-Notes.md)
+2. :calendar: 2026-12-09 - [Agenda/meeting notes](2026-12-09_GovernanceForkReview_Agenda-Notes.md) _(notes pending)_
+3. :calendar: 2026-12-23 - _CANCELLED - holidays_
+
 
 _Held as separate workstreams, before the merge:_
 
